@@ -1,7 +1,7 @@
 ### IMU - STM32 project
 ---
 Learning a new uC always involves getting a hardware dev board, setting up a 
-development environment, writing some code to blink an LED, and then moving on to doing something meaningful with the uC.  This guide focuses on reading an IMU with the STM32 family of microcontrollers.
+development environment, writing some code to blink an LED, and then moving on to doing something meaningful with the uC.  This guide focuses on reading an IMU sensor with the STM32 family of microcontrollers.
 
 We'll start with I2C, which we'll use to talk to an [Adafruit 10 DOF IMU](https://www.adafruit.com/product/1604) sensor board.
 
