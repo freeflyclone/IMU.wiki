@@ -1,10 +1,9 @@
 ### IMU - STM32 project
-
+---
 Learning a new uC always involves getting a hardware dev board, setting up a 
-development environment, writing some code to blink an LED.
+development environment, writing some code to blink an LED, and then moving on to doing something meaningful with the uC.  This guide focuses on reading an IMU with the STM32 family of microcontrollers.
 
-In this case, I need to get cozy with STM32 products, and the usual serial I/O goodies.
-I'm starting with I2C, which I'll use to talk to an [Adafruit 10 DOF IMU](https://www.adafruit.com/product/1604) sensor board.
+We'll start with I2C, which we'll use to talk to an [Adafruit 10 DOF IMU](https://www.adafruit.com/product/1604) sensor board.
 
 This project was created on 64 bit Linux (Ubuntu 16.04) using STM32CubeMX, exporting to SW4STM32 build system, and using Eclipse IDE.  I installed the [System Workbench for STM32](http://www.openstm32.org/HomePage) from inside Eclipse following [these](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse?structure=Documentation) instructions.
 
