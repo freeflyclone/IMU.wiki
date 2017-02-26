@@ -1,1 +1,1 @@
-### IMU - an STM32 project
+### IMU - STM32 project
