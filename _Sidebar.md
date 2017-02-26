@@ -4,5 +4,4 @@
 * [[Linux Host|Linux Host]]
 
 ### Phase One - Tools Install
-* [[Eclipse IDE|Eclipse IDE]]
-* [[Toolchain|Toolchain]]
+* [[Eclipse IDE & Toolchain|Eclipse IDE & Toolchain]]
