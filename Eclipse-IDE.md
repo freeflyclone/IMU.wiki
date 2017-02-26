@@ -1,0 +1,1 @@
+Carmine Noviello has a great seriest on how to install the Eclipse IDE and STM32 tools.  You can find it [here](http://www.carminenoviello.com/2014/12/28/setting-gcceclipse-toolchain-stm32nucleo-part-1/).
