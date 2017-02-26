@@ -1,3 +1,5 @@
+### IMU - STM32 project
+
 Learning a new uC always involves getting a hardware dev board, setting up a 
 development environment, writing some code to blink an LED.
 
