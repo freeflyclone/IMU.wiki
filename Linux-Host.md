@@ -4,7 +4,7 @@ While it's possible to do cross-compiling for STM32 bare-metal development on Wi
 
 ### Machine Configuration
 
-If you're like me, you don't like to wait.  SSD's and lots of RAM (
+If you're like me, you don't like to wait.  I recommend SSD's and lots of RAM.
 
 I have configured a triple-boot setup on separate SSD drives, so switching operating systems is painless as can be.
 
