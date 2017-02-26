@@ -3,6 +3,6 @@
 * [[Assumptions|Assumptions]]
 * [[Linux Host|Linux Host]]
 
-### Phase One - Tools Installation
+### Phase One - Tools Install
 * [[Eclipse IDE|Eclipse IDE]]
 * [[Toolchain|Toolchain]]
